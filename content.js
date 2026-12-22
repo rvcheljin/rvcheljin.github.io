@@ -101,8 +101,8 @@ window.SITE = {
     lead: { zh: "我是 Rachel，從構思腳本、拍攝到剪接，都可以獨立完成。", en: "I'm Rachel. From script ideas and filming to the final cut, I can do it all on my own." },
     text: [
       {
-        zh: "目前在香港一家室內設計公司做數字營銷。工作流結合了市面上最先進的 AI 工具輔助腳本、畫面生成與剪接，實拍部分亦可親自掌鏡。",
-        en: "I do digital marketing at an interior design company in Hong Kong. My workflow uses the most advanced AI tools on the market for scripts, visuals and editing, and I can film on location myself."
+        zh: "目前在香港一家室內設計公司做數字營銷，同時運營三個品牌帳號。由腳本、畫面拍攝/生成到剪接，都會用市面上最先進的 AI 工具提升效率。",
+        en: "I do digital marketing at an interior design company in Hong Kong, where I run three brand accounts. From scripts to filming, generated visuals and editing, I use the most advanced AI tools on the market to work faster."
       },
       {
         zh: "工作以外，我經營小紅書帳號「Rachel日記」，分享香港生活與旅行攻略，累積 15.4 萬獲讚與收藏。與多個品牌建立商務合作推廣。",
