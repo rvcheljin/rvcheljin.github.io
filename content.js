@@ -59,12 +59,12 @@ window.SITE = {
     open: { zh: "打開資料夾", en: "Open the folder" },
     close: { zh: "收起資料夾", en: "Close the folder" },
     cards: [
-      { title: { zh: "Tinson Design", en: "Tinson Design" }, sub: { zh: "室內設計", en: "Interior design" }, image: "images/cover-tinson.webp", go: "tinson" },
-      { title: { zh: "S Design", en: "S Design" }, sub: { zh: "高端室內設計", en: "Luxury interiors" }, image: "images/cover-s-design.webp", go: "s-design" },
-      { title: { zh: "AI 影片製作", en: "AI films" }, image: "images/cover-ai-film.webp", go: "ai-film" },
-      { title: { zh: "IG 貼文", en: "IG posts" }, image: "images/cover-expo.webp", go: "ig" },
-      { title: { zh: "工展會 x 馬百良", en: "Expo x Ma Pak Leung" }, image: "images/cover-mapakleung.webp", go: "mapakleung" },
-      { title: { zh: "小紅書", en: "Xiaohongshu" }, image: "images/cover-xiaohongshu.webp", go: "xiaohongshu" }
+      { title: { zh: "Tinson Design", en: "Tinson Design" }, sub: { zh: "室內設計", en: "Interior design" }, image: "images/card-tinson.webp", go: "tinson" },
+      { title: { zh: "S Design", en: "S Design" }, sub: { zh: "高端室內設計", en: "Luxury interiors" }, image: "images/card-s-design.webp", go: "s-design" },
+      { title: { zh: "AI 影片製作", en: "AI films" }, image: "images/card-ai-film.webp", go: "ai-film" },
+      { title: { zh: "IG 貼文", en: "IG posts" }, image: "images/card-ig.webp", go: "ig" },
+      { title: { zh: "工展會 x 馬百良", en: "Expo x Ma Pak Leung" }, image: "images/card-mapakleung.webp", go: "mapakleung" },
+      { title: { zh: "小紅書", en: "Xiaohongshu" }, image: "images/card-xiaohongshu.webp", go: "xiaohongshu" }
     ]
   },
 
