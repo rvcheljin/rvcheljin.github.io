@@ -59,8 +59,8 @@ window.SITE = {
     open: { zh: "打開資料夾", en: "Open the folder" },
     close: { zh: "收起資料夾", en: "Close the folder" },
     cards: [
-      { title: { zh: "S Design", en: "S Design" }, sub: { zh: "高端室內設計", en: "Luxury interiors" }, image: "images/cover-s-design.webp", go: "s-design" },
       { title: { zh: "Tinson Design", en: "Tinson Design" }, sub: { zh: "室內設計", en: "Interior design" }, image: "images/cover-tinson.webp", go: "tinson" },
+      { title: { zh: "S Design", en: "S Design" }, sub: { zh: "高端室內設計", en: "Luxury interiors" }, image: "images/cover-s-design.webp", go: "s-design" },
       { title: { zh: "AI 影片製作", en: "AI films" }, image: "images/cover-ai-film.webp", go: "ai-film" },
       { title: { zh: "IG 貼文", en: "IG posts" }, image: "images/cover-expo.webp", go: "ig" },
       { title: { zh: "工展會 x 馬百良", en: "Expo x Ma Pak Leung" }, image: "images/cover-mapakleung.webp", go: "mapakleung" },
@@ -114,25 +114,6 @@ window.SITE = {
   // 每一項是一個版面，由上至下排列
   panels: [
     {
-      id: "s-design",
-      kind: { zh: "高端室內設計", en: "Luxury interiors" },
-      title: "S Design.",
-      tags: { zh: "#高端品牌廣告", en: "#Premium brand ads" },
-      // 四點加起來 150 字以內
-      points: [
-        { label: { zh: "目標", en: "Goal" }, text: { zh: "介紹 S Design 的全屋訂製服務，請客人預約參觀 showroom。", en: "Introduce S Design's whole-home custom furniture and bring clients to book a showroom visit." } },
-        { label: { zh: "我負責什麼", en: "My role" }, text: { zh: "兩條廣告的腳本、拍攝和剪接；項目片的 AI prompt 和剪接；收納案例的拍攝和改稿。", en: "Script, filming and editing for the two ads. AI prompts and editing for the project film. Filming and script edits for the storage film." } },
-        { label: { zh: "怎樣做", en: "Approach" }, text: { zh: "廣告先拍櫃門、皮料和手工，再交代設計、度尺和安裝。", en: "The ads open on doors, leather and joinery, then show design, measuring and installation." } },
-        { label: { zh: "結果", en: "Outcome" }, text: { zh: "交付四條直向影片，長 23 至 51 秒。", en: "Delivered four vertical films, 23 to 51 seconds long." } }
-      ],
-      films: [
-        { id: "sd-craft", make: "human", length: "0:51", title: { zh: "全屋訂製工藝廣告", en: "Craftsmanship ad" }, role: { zh: "腳本、拍攝、剪接", en: "Script, filming, editing" } },
-        { id: "sd-showroom", make: "both", length: "0:45", title: { zh: "Showroom 廣告", en: "Showroom ad" }, role: { zh: "腳本、拍攝、剪接，部分片段由 AI 生成", en: "Script, filming, editing. Some shots are AI-generated" } },
-        { id: "sd-tworoom", make: "both", length: "0:39", title: { zh: "兩房收納案例", en: "Two-bedroom storage" }, role: { zh: "拍攝素材、修改腳本，由 AI 起稿和剪接", en: "Filming, script edits. AI drafted the script and edited" }, note: { zh: "室內畫面是效果圖，並非完工實景。", en: "Interiors are renderings, not a finished home." } },
-        { id: "sd-grosvenor", make: "both", length: "0:23", title: { zh: "Grosvenor Place 項目片", en: "Grosvenor Place film" }, role: { zh: "AI prompt、剪接", en: "AI prompts, editing" }, note: { zh: "室內效果圖由 AI 生成，並非完工實景。", en: "Interiors are AI-generated, not a finished home." } }
-      ]
-    },
-    {
       id: "tinson",
       kind: { zh: "室內設計", en: "Interior design" },
       title: "Tinson Design.",
@@ -163,6 +144,25 @@ window.SITE = {
       films: [
         { id: "yt-sierra", make: "human", length: "0:36", title: { zh: "Sierra Sea 業主訪問", en: "Sierra Sea homeowner interview" }, role: { zh: "腳本、拍攝、剪接。這裡是 36 秒精華，全片 9 分 45 秒。", en: "Script, filming, editing. This is a 36-second cut of a 9:45 film." }, link: "https://youtu.be/YcNvzZlD1DI" },
         { id: "yt-threebeds", make: "both", length: "0:44", title: { zh: "一間細房三張床", en: "Three beds in one small room" }, role: { zh: "腳本、拍攝，用 AI 剪接。這裡是 44 秒精華，全片 5 分 12 秒。", en: "Script, filming, edited with AI. This is a 44-second cut of a 5:12 film." }, link: "", linkNote: { zh: "完整版尚未在 YouTube 發佈。", en: "The full film is not on YouTube yet." } }
+      ]
+    },
+    {
+      id: "s-design",
+      kind: { zh: "高端室內設計", en: "Luxury interiors" },
+      title: "S Design.",
+      tags: { zh: "#高端品牌廣告", en: "#Premium brand ads" },
+      // 四點加起來 150 字以內
+      points: [
+        { label: { zh: "目標", en: "Goal" }, text: { zh: "介紹 S Design 的全屋訂製服務，請客人預約參觀 showroom。", en: "Introduce S Design's whole-home custom furniture and bring clients to book a showroom visit." } },
+        { label: { zh: "我負責什麼", en: "My role" }, text: { zh: "兩條廣告的腳本、拍攝和剪接；項目片的 AI prompt 和剪接；收納案例的拍攝和改稿。", en: "Script, filming and editing for the two ads. AI prompts and editing for the project film. Filming and script edits for the storage film." } },
+        { label: { zh: "怎樣做", en: "Approach" }, text: { zh: "廣告先拍櫃門、皮料和手工，再交代設計、度尺和安裝。", en: "The ads open on doors, leather and joinery, then show design, measuring and installation." } },
+        { label: { zh: "結果", en: "Outcome" }, text: { zh: "交付四條直向影片，長 23 至 51 秒。", en: "Delivered four vertical films, 23 to 51 seconds long." } }
+      ],
+      films: [
+        { id: "sd-craft", make: "human", length: "0:51", title: { zh: "全屋訂製工藝廣告", en: "Craftsmanship ad" }, role: { zh: "腳本、拍攝、剪接", en: "Script, filming, editing" } },
+        { id: "sd-showroom", make: "both", length: "0:45", title: { zh: "Showroom 廣告", en: "Showroom ad" }, role: { zh: "腳本、拍攝、剪接，部分片段由 AI 生成", en: "Script, filming, editing. Some shots are AI-generated" } },
+        { id: "sd-tworoom", make: "both", length: "0:39", title: { zh: "兩房收納案例", en: "Two-bedroom storage" }, role: { zh: "拍攝素材、修改腳本，由 AI 起稿和剪接", en: "Filming, script edits. AI drafted the script and edited" }, note: { zh: "室內畫面是效果圖，並非完工實景。", en: "Interiors are renderings, not a finished home." } },
+        { id: "sd-grosvenor", make: "both", length: "0:23", title: { zh: "Grosvenor Place 項目片", en: "Grosvenor Place film" }, role: { zh: "AI prompt、剪接", en: "AI prompts, editing" }, note: { zh: "室內效果圖由 AI 生成，並非完工實景。", en: "Interiors are AI-generated, not a finished home." } }
       ]
     },
     {
